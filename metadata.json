@@ -1,0 +1,6 @@
+{
+  "name": "Bilal AI Studio",
+  "description": "A premium full-stack AI development playground and assistant studio built on Gemini. Configure, test, and save custom prompt presets with real-time streaming, chat grounding, and curated multi-expert models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
